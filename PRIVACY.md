@@ -33,4 +33,4 @@ If this policy changes, the updated version will be posted here.
 
 ## Contact
 
-For questions or concerns, open an issue on the [GitHub repository](https://github.com/Mnanauk1/redgifs-clean-view/issues).
+For questions or concerns, open an issue on the [GitHub repository](https://github.com/HOC96/redgifs-clean-view/issues).
