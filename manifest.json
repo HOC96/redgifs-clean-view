@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "RedGifs Clean View",
+  "version": "1.2",
+  "description": "Hide UI overlays on RedGifs for a clean fullscreen viewing experience",
+  "permissions": ["storage"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.redgifs.com/*"],
+      "css": ["clean.css"],
+      "js": ["clean.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
